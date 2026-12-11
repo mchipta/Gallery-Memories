@@ -49,3 +49,7 @@ The default 3 min 20 sec interval is checked when the widget comes into view. It
 </details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
+
+## More modules
+
+[App Library](https://github.com/mchipta/HyperOS-App-Library) · [Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
