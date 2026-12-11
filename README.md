@@ -1,6 +1,10 @@
+# Gallery Memories — rotating photo widget for Xiaomi Gallery
+
+**[English](#english) · [Русская версия](#русская-версия)**
+
 <p align="center"><img src="cover.svg" width="680" alt="Gallery Memories cover"></p>
 
-# Gallery Memories — rotating photo widget for Xiaomi Gallery
+## English
 
 Adds a separate Gallery widget for a selected folder or Gallery Favorites. Available sizes: 2×2, 2×3, 4×2 and 4×4.
 
@@ -29,8 +33,9 @@ The default 3 min 20 sec interval is checked when the widget comes into view. It
 
 **Rollback:** Disable this module in LSPosed and reboot.
 
-<details>
-<summary><strong>Русская версия</strong></summary>
+---
+
+## Русская версия
 
 **Фотовиджет «Воспоминания» для Галереи Xiaomi.** Добавляет отдельный виджет Галереи с фото из папки или «Избранного». Размеры: 2×2, 2×3, 4×2 и 4×4.
 
@@ -45,8 +50,6 @@ The default 3 min 20 sec interval is checked when the widget comes into view. It
 **Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Лента виджетов: `com.mi.globalminusscreen` 13.33.61; Галерея Xiaomi 5.4.3.12 Global. На других сборках совместимость не подтверждена.
 
 **Откат.** Отключи модуль в LSPosed и перезагрузи телефон.
-
-</details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
 
