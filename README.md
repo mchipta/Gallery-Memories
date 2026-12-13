@@ -12,7 +12,7 @@ Adds a separate Gallery widget for a selected folder or Gallery Favorites. Avail
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/Gallery-Memories?style=flat&color=5c70d6)](https://github.com/mchipta/Gallery-Memories/stargazers)
 
-**[Download APK](https://github.com/mchipta/Gallery-Memories/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Download APK](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
 ## Screenshots
 
@@ -23,7 +23,7 @@ Adds a separate Gallery widget for a selected folder or Gallery Favorites. Avail
 
 ## Install & activate
 
-1. Download the **APK** from [Release assets](https://github.com/mchipta/Gallery-Memories/releases/latest) and install it as an Android app.
+1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) and install it as an Android app.
 2. In **LSPosed → Modules**, enable **Gallery Memories** and select only `com.mi.globalminusscreen`.
 3. Restart the phone and add **Gallery → Memories** from the green Xiaomi widget feed. Pick a folder or grant full photo access for Favorites.
 
@@ -41,7 +41,7 @@ The default 3 min 20 sec interval is checked when the widget comes into view. It
 
 **Установка и активация**
 
-1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/Gallery-Memories/releases/latest) и установи как обычное приложение.
+1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) и установи как обычное приложение.
 2. Открой **LSPosed → Модули**, включи **Gallery Memories** и отметь только `com.mi.globalminusscreen`.
 3. Перезагрузи телефон и добавь **Галерея → Воспоминания** через зелёную ленту виджетов Xiaomi. Выбери папку или дай полный доступ к фото для «Избранного».
 
