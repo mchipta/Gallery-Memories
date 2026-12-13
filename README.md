@@ -1,7 +1,5 @@
 # Gallery Memories — rotating photo widget for Xiaomi Gallery
 
-**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`.
-
 [![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)
 
 **[English](#english) · [Русская версия](#русская-версия)**
@@ -31,9 +29,7 @@ Adds a separate Gallery widget for a selected folder or Gallery Favorites. Avail
 
 The default 3 min 20 sec interval is checked when the widget comes into view. It is not a timer that runs while the screen is locked. The blue App Vault is not the documented setup.
 
-## Compatibility & rollback
-
-**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Documented widget host: `com.mi.globalminusscreen` 13.33.61; Xiaomi Gallery 5.4.3.12 Global. Other builds are not confirmed.
+## Rollback
 
 **Rollback:** Disable this module in LSPosed and reboot.
 
@@ -51,8 +47,6 @@ The default 3 min 20 sec interval is checked when the widget comes into view. It
 
 Интервал по умолчанию 3 мин 20 с проверяется при появлении виджета на экране. При заблокированном телефоне смены по этому интервалу ждать не нужно. Инструкция рассчитана на зелёную, а не синюю ленту.
 
-**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Лента виджетов: `com.mi.globalminusscreen` 13.33.61; Галерея Xiaomi 5.4.3.12 Global. На других сборках совместимость не подтверждена.
-
 **Откат.** Отключи модуль в LSPosed и перезагрузи телефон.
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
@@ -60,3 +54,5 @@ The default 3 min 20 sec interval is checked when the widget comes into view. It
 ## More modules
 
 [App Library](https://github.com/mchipta/HyperOS-App-Library) · [Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+
+**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`; `com.mi.globalminusscreen` 13.33.61; Xiaomi Gallery / Галерея Xiaomi 5.4.3.12 Global.
