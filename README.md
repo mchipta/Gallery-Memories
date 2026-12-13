@@ -4,7 +4,7 @@
 
 **[English](#english) · [Русская версия](#русская-версия)**
 
-<p align="center"><img src="cover.svg" width="680" alt="Gallery Memories cover"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mchipta/HyperOS-Lab/main/covers/gallery-memories.jpg" width="680" alt="Gallery Memories cover"></p>
 
 ## English
 
@@ -12,7 +12,7 @@ Adds a separate Gallery widget for a selected folder or Gallery Favorites. Avail
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/Gallery-Memories?style=flat&color=5c70d6)](https://github.com/mchipta/Gallery-Memories/stargazers)
 
-**[Download APK](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Download APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Lab)
 
 ## Screenshots
 
@@ -23,7 +23,7 @@ Adds a separate Gallery widget for a selected folder or Gallery Favorites. Avail
 
 ## Install & activate
 
-1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) and install it as an Android app.
+1. Download the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13) and install it as an Android app.
 2. In **LSPosed → Modules**, enable **Gallery Memories** and select only `com.mi.globalminusscreen`.
 3. Restart the phone and add **Gallery → Memories** from the green Xiaomi widget feed. Pick a folder or grant full photo access for Favorites.
 
@@ -41,7 +41,7 @@ The default 3 min 20 sec interval is checked when the widget comes into view. It
 
 **Установка и активация**
 
-1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) и установи как обычное приложение.
+1. Скачай **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13) и установи как обычное приложение.
 2. Открой **LSPosed → Модули**, включи **Gallery Memories** и отметь только `com.mi.globalminusscreen`.
 3. Перезагрузи телефон и добавь **Галерея → Воспоминания** через зелёную ленту виджетов Xiaomi. Выбери папку или дай полный доступ к фото для «Избранного».
 
@@ -53,6 +53,6 @@ The default 3 min 20 sec interval is checked when the widget comes into view. It
 
 ## More modules
 
-[App Library](https://github.com/mchipta/HyperOS-App-Library) · [Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+[App Library](https://github.com/mchipta/HyperOS-App-Library) · [Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout) · **[Full module catalog](https://github.com/mchipta/HyperOS-Lab)**
 
 **Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`; `com.mi.globalminusscreen` 13.33.61; Xiaomi Gallery / Галерея Xiaomi 5.4.3.12 Global.
